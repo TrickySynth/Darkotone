@@ -1,0 +1,149 @@
+{
+    "name": "Darkotone Green",
+    "description": "a simple dark theme with accent colors very present",
+    "authors": [
+        {
+            "name": "rushb1331uwu, Synthasette"
+        }
+    ],
+    "semanticColors": {
+        "BACKGROUND_ACCENT": [
+            "#09f230"
+        ],
+        "BACKGROUND_BASE_LOW": [
+            "#000000"
+        ],
+        "BACKGROUND_BASE_LOWER": [
+          "#000000"
+          ],
+        "BACKGROUND_BASE_LOWEST": [
+            "#101010"
+          ],
+        "EMBED_BACKGROUND" : [
+          "#101010"
+          ],
+        "BACKGROUND_SURFACE_HIGH" : [
+            "#101010"
+          ],
+        "PANEL_BG" : [
+            "#1A1A1A"
+          ],
+        "REDESIGN_BUTTON_SECONDARY_BACKGROUND" : [
+            "#1A1A1A"
+          ],
+        "REDESIGN_BUTTON_SECONDARY_BORDER" : [
+            "#09f230"
+          ],
+        "MESSAGE_MENTIONED_BACKGROUND_DEFAULT" : [
+            "#005154"
+          ],
+        "TEXT_MUTED" : [
+            "09f230"
+           ],
+        "BORDER_MUTED" : [
+          "#09f230"
+          ],
+        "BORDER_STRONG" : [
+          "#09f230"
+          ],
+        "CARD_BACKGROUND_DEFAULT" : [
+          "#000000"
+          ],
+        "CHANNEL_ICON" : [
+          "#09f230"
+          ],
+        "INTERACTIVE_ICON_DEFAULT" : [
+          "#09f230"
+          ],
+        "INTERACTIVE_TEXT_ACTIVE" :[
+          "#09f230"
+          ],
+        "MOBILE_TEXT_HEADING_PRIMARY" : [
+          "#09f230"
+          ],
+        "BUTTON_OUTLINE_DANGER_BORDER" : [
+          "#09f230"
+          ],
+        "REDESIGN_BUTTON_PRIMARY_PRESSED_BACKGROUND" : [
+          "#09f230"
+          ],
+        "MOBILE_ANDROID_BUTTON_BACKGROUND_RIPPLE" : [
+          "#09f230"
+          ],
+        "REDESIGN_CHANNEL_NAME_TEXT" : [
+          "#09f230"
+          ],
+        "REDESIGN_INPUT_CONTROL_SELECTED" : [
+          "#09f230"
+          ],
+        "TEXT_DEFAULT" : [
+          "#b1efbb"
+          ],
+        "INTERACTIVE_TEXT_DEFAULT" : [
+          "#09f230"
+          ],
+        "THREAD_CHANNEL_SPINE" : [
+          "#09f230"
+          ],
+        "MOBILE_EXPRESSION_PICKER_BACKGROUND_DEFAULT" : [
+          "#101010"
+          ],
+        "BG_SURFACE_OVERLAY_TMP" : [
+          "#101010"
+          ],
+        "CARD_SECONDARY_BG" : [
+            "#101010"
+          ],
+        "INPUT_BACKGROUND_DEFAULT" : [
+            "#101010"
+          ],
+        "INTERACTIVE_BACKGROUND_ACTIVE" : [
+           "#21999E"
+          ],
+        "BACKGROUND_MOD_STRONG" : [
+          "#21999E"
+          ],
+        "INTERACTIVE_MUTED" : [
+          "#21999E"
+          ],
+        "BACKGROUND_BRAND" : [
+          "#21999E"
+          ],
+        "TEXT_STRONG" : [
+          "#b1efbb"
+          ],
+        "BORDER_SUBTLE" : [
+          "#59ea71"
+          ]
+    },
+    "rawColors": {
+        "PLUM_1": "#09f230",
+        "PLUM_10": "#09f230",
+        "PLUM_17": "#000000",
+        "PLUM_18": "#000000",
+        "PLUM_22": "#000000",
+        "PLUM_15": "#09f230",
+        "PRIMARY_400": "#09f230",
+        "BLUE_345": "#09f230",
+        "BRAND_260": "#09f230",
+        "BRAND_360": "#09f230",
+        "BRAND_500": "#09f230",
+        "PLUM_9": "#09f230",
+        "PLUM_20": "#000000",
+        "RED_400": "#09f230",
+        "plum_13": "#09f230",
+        "BRAND_560": "#09f230",
+        "PRIMARY_700": "#09f230"
+    },
+    "plus": {
+        "version": 0,
+        "mentionLineColor": "#09f230"
+    },
+    "spec": 2
+}
+
+
+"background": {
+        "url": "https://file.garden/aHV7z_YByAEu2yGK/Code.jpg",
+	"alpha": 1
+    },
